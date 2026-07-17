@@ -1,3 +1,5 @@
 Git Practice
 This repository is created to learn git and github
 welcome to git and github
+Git Learning Project
+Git Global information Tracker
